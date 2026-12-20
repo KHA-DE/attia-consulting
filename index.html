@@ -235,7 +235,7 @@ const T = {
     wallSub:'Ausgewählte Gründungen, Exits und Standardisierungsgremien, über vier Technologiewellen.',
     netHint:'Mit der Maus über einen Knoten fahren oder tippen, um die Verbindungen zu sehen.',
     cEy:'Kontakt', cH:'Sprechen wir.',
-    cLabels:['Telefon','E-Mail','Anschrift','Name','Nachricht','Anfrage senden'],
+    cLabels:['Telefon','E-Mail','Anschrift','Name','Nachricht','Anfrage senden','Fax'],
     cPlace:['Ihr Name','name@firma.de','Worum geht es?'],
     cAddr:'Gorch-Fock-Haus · Breite Straße 159 · 22767 Hamburg',
     done:['Gesendet','Vielen Dank','Wir melden uns kurzfristig unter'],
@@ -266,7 +266,7 @@ const T = {
     wallSub:'Selected ventures, exits and standards bodies, across four waves of technology.',
     netHint:'Hover or tap a node to trace its connections.',
     cEy:'Contact', cH:"Let's talk.",
-    cLabels:['Phone','Email','Address','Name','Message','Send enquiry'],
+    cLabels:['Phone','Email','Address','Name','Message','Send enquiry','Fax'],
     cPlace:['Your name','name@company.com','What is it about?'],
     cAddr:'Gorch-Fock-Haus · Breite Straße 159 · 22767 Hamburg · Germany',
     done:['Sent','Thank you','We will get back to you shortly at'],
@@ -405,6 +405,7 @@ function view(lang){
       <span class="eyebrow">${t.cEy}</span>
       <h2 class="ch">${t.cH}</h2>
       <div class="row"><div class="k">${t.cLabels[0]}</div><div class="v">+49 172 4235533</div></div>
+      <div class="row"><div class="k">${t.cLabels[6]}</div><div class="v">+49 40 35671327</div></div>
       <div class="row"><div class="k">${t.cLabels[1]}</div><div class="v"><a href="mailto:karim@attia.consulting">karim@attia.consulting</a></div></div>
       <div class="row"><div class="k">${t.cLabels[2]}</div><div class="v">${t.cAddr}</div></div>
     </div>
